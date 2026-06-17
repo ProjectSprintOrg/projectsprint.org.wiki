@@ -19,7 +19,7 @@ Project Sprint は、[CC BY-SA 4.0ライセンス](https://github.com/ProjectSpr
 **Issues** : [New issue](https://github.com/ProjectSprintOrg/projectsprint.org/issues/new) からご投稿いただければ、内容に応じてメンバーがサポートしたりフィードバックをお返ししたりします。<BR><BR>
 **Pull Requests** : <BR>
 1. あなたの作業用ブランチを作成してください。<BR>
-　Source となるブランチは、「master」を指定してください。<BR>
+　Source となるブランチは、「main」を指定してください。<BR>
 　ブランチ名に特にルールはありませんが、「dev-」の後ろにご提案の内容を簡潔に示す英単語等を付す形で作成していただけると判別しやすくなります（例: dev-creativity）。<BR>
 1. 作業が終わったら、Pull Request を作成してください。<BR>
 　base となるブランチは、「develop」を指定してください。<BR>
@@ -38,7 +38,7 @@ Project Sprint は、[CC BY-SA 4.0ライセンス](https://github.com/ProjectSpr
 
 # 4. 参加中のメンバー
 ## 4.1 メンテナー
-[@motoi](https://github.com/motoi) 、[@KokoroKagawa](https://github.com/KokoroKagawa)  
+[@motoi](https://github.com/motoi) 、[@KokoroKagawa](https://github.com/KokoroKagawa) 、[] 
 
 プロジェクトの方向性やProject Sprintの構築に責任を持ち、このリポジトリ上で行われる議論のファシリテーションやトリアージ、Issueのリリース管理を行っています。
 
