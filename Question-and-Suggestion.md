@@ -38,7 +38,7 @@ Project Sprint は、[CC BY-SA 4.0ライセンス](https://github.com/ProjectSpr
 
 # 4. 参加中のメンバー
 ## 4.1 メンテナー
-[@motoi](https://github.com/motoi) 、[@KokoroKagawa](https://github.com/KokoroKagawa) 
+[@motoi](https://github.com/motoi) 、[@KokoroKagawa](https://github.com/KokoroKagawa) 、[@cp-taketomi-takuya](https://github.com/cp-taketomi-takuya)
 
 プロジェクトの方向性やProject Sprintの構築に責任を持ち、このリポジトリ上で行われる議論のファシリテーションやトリアージ、Issueのリリース管理を行っています。
 
